@@ -20,7 +20,7 @@ Thứ tự hai lượt có thể đảo, miễn là mỗi người làm intervie
 
 | Thành viên | Mã người tham gia | Đạt tiêu chí? |
 |---|---|---|
-| Thành viên 1: ……… | P1 | Có / Không |
+| Thành viên 1: Hoàng Minh Diệp | P1 | Có — chuyển cho bạn cùng phòng trong 7 ngày qua |
 | Thành viên 2: ……… | P2 | Có / Không |
 | Thành viên 3: ……… | P3 | Có / Không |
 
@@ -105,18 +105,28 @@ Sau đó tắt ghi âm.
 
 Điền trong 10 phút cuối, khi còn nhớ rõ. Nghe lại đoạn ghi âm để chép **exact quote** cho đúng.
 
-### Interview Record · P1 · Interviewer: ………
+### Interview Record · P1 · Interviewer: chưa ghi nhận
 
-**Mã người tham gia:** P1 · **Đúng tiêu chí tuyển:** Có / Không · **Đồng ý ghi âm:** Có / Không
+**Nguồn:** ghi âm dài khoảng 5 phút 16 giây; mốc thời gian bên dưới tính từ đầu bản ghi. P1 trong hồ sơ này là người kể chuyện chuyển tiền cho bạn cùng phòng.
+
+**Mã người tham gia:** P1 · **Đúng tiêu chí tuyển:** Có — kể đã chuyển cho bạn cùng phòng hôm qua, sau khi bạn đặt cơm giúp (00:02–00:18). · **Đồng ý ghi âm:** Chưa xác minh — transcript không thể hiện lời xin phép hoặc xác nhận đồng ý ghi âm; không suy ra là đã đồng ý. Cần xác minh trước khi sử dụng bản ghi theo yêu cầu Chặng 3.
 
 | Điều cần giữ lại | Ghi chép |
 |---|---|
-| Câu chuyện gần nhất: user đang ở đâu và cố làm gì? | |
-| User đã thực sự làm gì? (các bước theo thứ tự) | |
-| Khó khăn và workaround đã dùng | |
-| Hậu quả hoặc chi phí | |
-| Điều bất ngờ, trái giả thuyết hoặc một exact quote | |
-| **Nghiêng về:** A / B / Không rõ / Khác. Căn cứ: | |
+| Câu chuyện gần nhất: user đang ở đâu và cố làm gì? | Hôm qua chuyển tiền cho bạn cùng phòng sau khi nhờ bạn đặt cơm/mua đồ ăn giúp (00:12–00:18, 00:50–00:58). **Địa điểm, số tiền và thời gian chuyển ngay hay để sau:** chưa được làm rõ. |
+| User đã thực sự làm gì? (các bước theo thứ tự) | P1 nói sau khi nhận mã hoặc thông tin chuyển tiền thì cần khoảng **30 giây–1 phút** để lưu mã hoặc nhập thông tin tài khoản, rồi nhập số tiền (00:58–01:21). P1 mô tả các cách thường dùng: gặp trực tiếp thì mở, đăng nhập app ngân hàng và quét mã; nhận mã qua tin nhắn thì tải ảnh, mở app và chọn ảnh để quét; không có mã thì nhập số tài khoản rồi số tiền (01:28–02:06). **Chưa rõ cách nào đã dùng trong lần trả tiền cơm hôm qua**; mốc 30 giây–1 phút là ước lượng P1 nêu, không phải đo thực tế. |
+| Khó khăn và workaround đã dùng | P1 nói việc nhập thông tin người nhận/quét mã mất thời gian hơn nhập số tiền (02:07–02:27; đoạn phiên âm có lỗi). Với người mới, P1 kể một lần đặt đồ ăn qua Zalo: người bán gửi ảnh mã, P1 tải ảnh rồi mở app ngân hàng để quét (03:38–04:01). Với người chuyển thường xuyên, P1 dùng chức năng lưu tài khoản đã chuyển, nhưng vẫn cần nhập số tiền và phải lưu thông tin trước (04:03–04:33). |
+| Hậu quả hoặc chi phí | Khoảng một tháng trước P1 kể đã chuyển nhầm số tiền cho bạn do **nhập dư một số 0**; P1 vào lịch sử giao dịch, chụp màn hình và gửi cho bạn để xử lý phần tiền đó; P1 nói việc này tốn thời gian và công sức (02:36–03:07). **Chưa rõ kết quả hoàn tiền hoặc thời gian xử lý.** P1 cũng nói đã có vài lần để quên và được bạn nhắc, gắn với app ngân hàng hoặc Wi-Fi không ổn định (03:08–03:26; phiên âm lỗi, cần xác minh). Không có chi tiết về một lần cụ thể hay bằng chứng rằng các lần này do thao tác nhập. |
+| Điều bất ngờ, trái giả thuyết hoặc một exact quote | Vấn đề P1 kể không chỉ liên quan tìm người nhận: có lần nhập sai số tiền và có lần trì hoãn gắn với app/kết nối. Trích **nguyên văn transcript tự động**, có thể khác lời nói thật: “mình nhập dư 1 số không” (02:45–02:48); “nó cũng hơi tốn thời gian bất tiện cho mình thật” (01:19–01:21). |
+| **Nghiêng về:** A / B / Không rõ / Khác. Căn cứ: | **A có tín hiệu, chưa đủ kết luận:** P1 tự mô tả việc nhập thông tin/quét mã tốn thời gian và nhập số tiền nhanh hơn. Trải nghiệm nhập dư số 0 cho thấy sai sót nhập liệu có hậu quả, nhưng không chứng minh đã chọn nhầm người hay trì hoãn vì thao tác. **Khác/B cần tìm hiểu thêm:** có đề cập quên sau khi gặp vấn đề app/Wi-Fi, song chưa có câu chuyện cụ thể; chưa có bằng chứng về khó chốt số tiền. Lần chuyển cho người mới là trả người bán đồ ăn, không phải trả bạn bè/người thân. |
+
+**Giới hạn của dữ liệu P1:**
+
+- Transcript không ghi rõ số lần chuyển trong tuần, số người nhận, số tiền của lần trả cơm, cách biết số tiền hay địa điểm; không tự điền các thông tin này.
+- Ví dụ người nhận mới là **người bán**, nên chỉ là bối cảnh bổ sung, không dùng để khẳng định hành vi chuyển P2P cho người quen.
+- Cuối buổi P1 tự nêu ý tưởng gom mã QR và nhập hoặc nói để tự tìm người/điền tiền (04:48–05:12). Đây là **ý tưởng**, không phải bằng chứng về hành vi hoặc mức độ sẵn sàng sử dụng tính năng.
+- Một số câu hỏi đặt lựa chọn sẵn, chẳng hạn hỏi bước tìm người nhận hay nhập tiền/nội dung (02:07–02:12). Cần cân nhắc nguy cơ dẫn dắt khi diễn giải câu trả lời.
+- Không có bằng chứng trong transcript về việc đổi vai hoặc hoàn thành đủ lượt phỏng vấn 15 phút; cần xác minh riêng với người thực hiện.
 
 ### Interview Record · P2 · Interviewer: ………
 
@@ -159,11 +169,11 @@ Khi cả 3 người về, mỗi người đọc **câu chuyện của mình tron
 
 | | P1 | P2 | P3 |
 |---|---|---|---|
-| Vướng ở đâu (A / B / khác) | | | |
-| Có hậu quả cụ thể? | | | |
-| Người nhận mới hay cố định? | | | |
-| Workaround | | | |
-| Quote đáng nhớ nhất | | | |
+| Vướng ở đâu (A / B / khác) | Tín hiệu A; cũng nhắc vấn đề app/kết nối, chưa đủ chi tiết | | |
+| Có hậu quả cụ thể? | Nhập dư một số 0, phải gửi ảnh giao dịch cho bạn xử lý; kết quả chưa rõ | | |
+| Người nhận mới hay cố định? | Bạn cùng phòng; ví dụ người mới là người bán đồ ăn | | |
+| Workaround | Lưu tài khoản người thường chuyển; tải ảnh mã để quét | | |
+| Quote đáng nhớ nhất | “mình nhập dư 1 số không” — transcript tự động, 02:45–02:48 | | |
 
 Chỉ có 3 người nên **chưa kết luận gì**. Bảng này để nhóm thấy pattern sơ bộ và chuẩn bị cho chặng tiếp theo.
 
