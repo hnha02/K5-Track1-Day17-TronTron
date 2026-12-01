@@ -2,6 +2,6 @@
 
 | Họ tên | Mã học viên |
 |---|---|
-| Hoàng Minh Diệp | ……… |
-| Phùng Nhài | ……… |
-| Trần Thị Hà Anh | ……… |
+| Trần Thị Hà Anh | *(bổ sung)* |
+| Hoàng Minh Diệp | 2A202603764 |
+| Phùng Thị Nhài | *(bổ sung)* |

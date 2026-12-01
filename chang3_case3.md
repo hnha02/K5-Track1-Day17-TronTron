@@ -130,7 +130,11 @@ Sau đó tắt ghi âm.
 
 ### Interview Record · P2 · Interviewer: Nhài
 
+<<<<<<< HEAD
+**Mã người tham gia:** P2 · **Đúng tiêu chí tuyển:** Không — trong 7 ngày qua không chuyển cho bạn bè/người thân, chỉ chuyển khoản cho shipper (đơn Shopee). Evidence dùng được nhưng **lệch tiêu chí**. · **Đồng ý ghi âm:** Có (file `interview/MaHV-Nhai-recording.m4a`)
+=======
 **Mã người tham gia:** P2 · **Đúng tiêu chí tuyển:** Không — trong 7 ngày qua không chuyển cho bạn bè/người thân, chỉ chuyển khoản cho shipper (đơn Shopee). Evidence dùng được nhưng **lệch tiêu chí**. · **Đồng ý ghi âm:** Có (file `evidence/P2_record.m4a`)
+>>>>>>> 3fa8ce754a6dfe556868a1aa19b754c1fe496f28
 
 | Điều cần giữ lại | Ghi chép |
 |---|---|
@@ -143,7 +147,7 @@ Sau đó tắt ghi âm.
 
 ### Interview Record · P3 · Interviewer: Trần Thị Hà Anh
 
-**Mã người tham gia:** P3 · **Đúng tiêu chí tuyển:** Có, một phần. Tuần vừa rồi có chuyển cho bạn bè, đồng nghiệp, người thân (tiền ăn, chia tiền đi chơi, gửi gia đình), nhưng chưa kể được **một lần cụ thể**. · **Đồng ý ghi âm:** Có (file `evidence/P3_record.m4a`)
+**Mã người tham gia:** P3 · **Đúng tiêu chí tuyển:** Có, một phần. Tuần vừa rồi có chuyển cho bạn bè, đồng nghiệp, người thân (tiền ăn, chia tiền đi chơi, gửi gia đình), nhưng chưa kể được **một lần cụ thể**. · **Đồng ý ghi âm:** Có (file `interview/MaHV-HaAnh-recording.m4a`)
 
 > ⚠️ **Lưu ý về chất lượng dữ liệu:**
 > - Câu 1–11 hỏi theo kiểu **“bạn thường…”**, không neo vào lần gần nhất, nên câu trả lời là mô tả chung, chưa phải một sự kiện có ngày giờ.
