@@ -22,7 +22,7 @@ Thứ tự hai lượt có thể đảo, miễn là mỗi người làm intervie
 |---|---|---|
 | Thành viên 1: Hoàng Minh Diệp | P1 | Có — chuyển cho bạn cùng phòng trong 7 ngày qua |
 | Thành viên 2: Nhài | P2 | Không (chỉ chuyển cho shipper) |
-| Thành viên 3: ……… | P3 | Có, một phần (chưa có sự kiện cụ thể) |
+| Thành viên 3: Trần Thị Hà Anh | P3 | Có, một phần (chưa có sự kiện cụ thể) |
 
 > Không ghi tên thật của người được phỏng vấn vào file, chỉ dùng mã P1, P2, P3.
 
@@ -105,7 +105,7 @@ Sau đó tắt ghi âm.
 
 Điền trong 10 phút cuối, khi còn nhớ rõ. Nghe lại đoạn ghi âm để chép **exact quote** cho đúng.
 
-### Interview Record · P1 · Interviewer: chưa ghi nhận
+### Interview Record · P1 · Interviewer: Hoàng Minh Diệp
 
 **Nguồn:** ghi âm dài khoảng 5 phút 16 giây; mốc thời gian bên dưới tính từ đầu bản ghi. P1 trong hồ sơ này là người kể chuyện chuyển tiền cho bạn cùng phòng.
 
@@ -128,9 +128,9 @@ Sau đó tắt ghi âm.
 - Một số câu hỏi đặt lựa chọn sẵn, chẳng hạn hỏi bước tìm người nhận hay nhập tiền/nội dung (02:07–02:12). Cần cân nhắc nguy cơ dẫn dắt khi diễn giải câu trả lời.
 - Không có bằng chứng trong transcript về việc đổi vai hoặc hoàn thành đủ lượt phỏng vấn 15 phút; cần xác minh riêng với người thực hiện.
 
-### Interview Record · P2 · Interviewer: ………
+### Interview Record · P2 · Interviewer: Nhài
 
-**Mã người tham gia:** P2 · **Đúng tiêu chí tuyển:** Không — trong 7 ngày qua không chuyển cho bạn bè/người thân, chỉ chuyển khoản cho shipper (đơn Shopee). Evidence dùng được nhưng **lệch tiêu chí**. · **Đồng ý ghi âm:** Có (file `VinUniversity.m4a`)
+**Mã người tham gia:** P2 · **Đúng tiêu chí tuyển:** Không — trong 7 ngày qua không chuyển cho bạn bè/người thân, chỉ chuyển khoản cho shipper (đơn Shopee). Evidence dùng được nhưng **lệch tiêu chí**. · **Đồng ý ghi âm:** Có (file `interview/MaHV-Nhai-recording.m4a`)
 
 | Điều cần giữ lại | Ghi chép |
 |---|---|
@@ -141,9 +141,9 @@ Sau đó tắt ghi âm.
 | Điều bất ngờ, trái giả thuyết hoặc một exact quote | **Trái giả thuyết với người nhận quen:** *“về người thân hay bạn bè thì mình cũng… hiện tại mình chưa thấy gặp vấn đề gì.”* · **Pain nằm ở người nhận mới:** *“shipper mà, có thể là hôm nay anh này, có thể là hôm nay anh khác… mình hơi bị lười trong cái việc mà lưu số tài khoản và vào ngân hàng paste lại rồi mình dán rồi mình điền số tiền.”* · **Rủi ro khi app tự lấy người nhận đã lưu:** *“mình điền tài khoản của trung tâm vào nhưng mà khi mà chuyển khoản thì nó lại nhảy sang tài khoản của bạn mình và lúc đấy mình lại không biết.”* |
 | **Nghiêng về:** A / B / Không rõ / Khác. Căn cứ: | **A, nhưng chỉ với người nhận mới** (shipper, không phải P2P) — directive dựa vào danh bạ/lịch sử nên không giúp được trường hợp này. Với **người nhận quen**, A **yếu** (đã có danh sách người nhận, “chưa thấy gặp vấn đề gì”). **B không thấy** (số tiền luôn biết trước). *Lưu ý:* hai câu “đúng rồi” cuối buổi trả lời cho câu hỏi dẫn dắt của interviewer nên **không tính là evidence**. |
 
-### Interview Record · P3 · Interviewer: ………
+### Interview Record · P3 · Interviewer: Trần Thị Hà Anh
 
-**Mã người tham gia:** P3 · **Đúng tiêu chí tuyển:** Có, một phần. Tuần vừa rồi có chuyển cho bạn bè, đồng nghiệp, người thân (tiền ăn, chia tiền đi chơi, gửi gia đình), nhưng chưa kể được **một lần cụ thể**. · **Đồng ý ghi âm:** Có (file `evidence/P3_record.m4a`)
+**Mã người tham gia:** P3 · **Đúng tiêu chí tuyển:** Có, một phần. Tuần vừa rồi có chuyển cho bạn bè, đồng nghiệp, người thân (tiền ăn, chia tiền đi chơi, gửi gia đình), nhưng chưa kể được **một lần cụ thể**. · **Đồng ý ghi âm:** Có (file `interview/MaHV-HaAnh-recording.m4a`)
 
 > ⚠️ **Lưu ý về chất lượng dữ liệu:**
 > - Câu 1–11 hỏi theo kiểu **“bạn thường…”**, không neo vào lần gần nhất, nên câu trả lời là mô tả chung, chưa phải một sự kiện có ngày giờ.
