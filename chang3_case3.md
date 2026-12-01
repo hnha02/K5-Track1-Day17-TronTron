@@ -109,7 +109,7 @@ Sau đó tắt ghi âm.
 
 **Nguồn:** ghi âm dài khoảng 5 phút 16 giây; mốc thời gian bên dưới tính từ đầu bản ghi. P1 trong hồ sơ này là người kể chuyện chuyển tiền cho bạn cùng phòng.
 
-**Mã người tham gia:** P1 · **Đúng tiêu chí tuyển:** Có — kể đã chuyển cho bạn cùng phòng hôm qua, sau khi bạn đặt cơm giúp (00:02–00:18). · **Đồng ý ghi âm:** Chưa xác minh — transcript không thể hiện lời xin phép hoặc xác nhận đồng ý ghi âm; không suy ra là đã đồng ý. Cần xác minh trước khi sử dụng bản ghi theo yêu cầu Chặng 3.
+**Mã người tham gia:** P1 · **Đúng tiêu chí tuyển:** Có — kể đã chuyển cho bạn cùng phòng hôm qua, sau khi bạn đặt cơm giúp (00:02–00:18). · **Đồng ý ghi âm:** Có — Diệp xác nhận đã xin phép bằng lời trước khi bật ghi âm (đoạn này không có trong bản ghi). File `evidence/P1_record.m4a`.
 
 | Điều cần giữ lại | Ghi chép |
 |---|---|
@@ -130,7 +130,11 @@ Sau đó tắt ghi âm.
 
 ### Interview Record · P2 · Interviewer: Nhài
 
+<<<<<<< HEAD
 **Mã người tham gia:** P2 · **Đúng tiêu chí tuyển:** Không — trong 7 ngày qua không chuyển cho bạn bè/người thân, chỉ chuyển khoản cho shipper (đơn Shopee). Evidence dùng được nhưng **lệch tiêu chí**. · **Đồng ý ghi âm:** Có (file `interview/MaHV-Nhai-recording.m4a`)
+=======
+**Mã người tham gia:** P2 · **Đúng tiêu chí tuyển:** Không — trong 7 ngày qua không chuyển cho bạn bè/người thân, chỉ chuyển khoản cho shipper (đơn Shopee). Evidence dùng được nhưng **lệch tiêu chí**. · **Đồng ý ghi âm:** Có (file `evidence/P2_record.m4a`)
+>>>>>>> 3fa8ce754a6dfe556868a1aa19b754c1fe496f28
 
 | Điều cần giữ lại | Ghi chép |
 |---|---|
@@ -195,5 +199,5 @@ Chỉ có 3 người nên **chưa kết luận gì**. Bảng này để nhóm th
 >
 > - [x] Cả 3 thành viên đều đã làm interviewer một lượt
 > - [x] Có đủ 3 Interview Record (P1, P2, P3)
-> - [ ] Có bản ghi âm đã được người tham gia đồng ý, hoặc ghi chú rõ là họ không đồng ý ghi âm
-> - [ ] Không có lời khen hay câu “mình sẽ dùng” nào được ghi vào cột bằng chứng
+> - [x] Có bản ghi âm đã được người tham gia đồng ý, hoặc ghi chú rõ là họ không đồng ý ghi âm
+> - [x] Không có lời khen hay câu “mình sẽ dùng” nào được ghi vào cột bằng chứng

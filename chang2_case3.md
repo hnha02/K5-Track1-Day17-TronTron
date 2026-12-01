@@ -106,12 +106,11 @@ Chỉ dùng khi cần đào sâu câu chuyện.
 
 | Thành viên | Interviewee | Đạt recruitment check? | Thời gian / hình thức | Vai trò (hỏi / ghi chép) |
 |---|---|---|---|---|
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
+| Hoàng Minh Diệp | P1 (người ngoài nhóm) | Có | 1–1, ghi âm | Tự hỏi, ghi âm thay người ghi chép |
+| Phùng ThịNhài | P2 (người ngoài nhóm) | Không: chỉ chuyển cho shipper | 1–1, ghi âm | Tự hỏi, ghi âm thay người ghi chép |
+| Trần Thị Hà Anh | P3 (người ngoài nhóm) | Có, một phần | 1–1, ghi âm | Tự hỏi, ghi âm thay người ghi chép |
 
-*Gợi ý:* đi theo cặp, một người hỏi và một người ghi chép. Cố gắng có ít nhất một interviewee chủ yếu chuyển cho **người nhà cố định**, và một interviewee hay **góp tiền với bạn bè hoặc đồng nghiệp**, để thấy cả hai phía của câu hỏi 3.
+*Cập nhật theo Chặng 3:* mỗi thành viên ghép riêng với một người ngoài nhóm và tự hỏi một mình, dùng ghi âm thay cho người ghi chép. Cố gắng có ít nhất một interviewee chủ yếu chuyển cho **người nhà cố định**, và một interviewee hay **góp tiền với bạn bè hoặc đồng nghiệp**, để thấy cả hai phía của câu hỏi 3.
 
 ---
 
