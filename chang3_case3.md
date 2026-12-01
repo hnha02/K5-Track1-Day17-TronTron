@@ -20,9 +20,9 @@ Thứ tự hai lượt có thể đảo, miễn là mỗi người làm intervie
 
 | Thành viên | Mã người tham gia | Đạt tiêu chí? |
 |---|---|---|
-| Thành viên 1: ……… | P1 | Có / Không |
-| Thành viên 2: ……… | P2 | Có / Không |
-| Thành viên 3: ……… | P3 | Có / Không |
+| Thành viên 1: Hoàng Minh Diệp | P1 | Có — chuyển cho bạn cùng phòng trong 7 ngày qua |
+| Thành viên 2: Nhài | P2 | Không (chỉ chuyển cho shipper) |
+| Thành viên 3: ……… | P3 | Có, một phần (chưa có sự kiện cụ thể) |
 
 > Không ghi tên thật của người được phỏng vấn vào file, chỉ dùng mã P1, P2, P3.
 
@@ -105,33 +105,41 @@ Sau đó tắt ghi âm.
 
 Điền trong 10 phút cuối, khi còn nhớ rõ. Nghe lại đoạn ghi âm để chép **exact quote** cho đúng.
 
-### Interview Record · P1 · Interviewer: ………
+### Interview Record · P1 · Interviewer: chưa ghi nhận
 
-*(Chép từ [round3.md](round3.md).)*
+**Nguồn:** ghi âm dài khoảng 5 phút 16 giây; mốc thời gian bên dưới tính từ đầu bản ghi. P1 trong hồ sơ này là người kể chuyện chuyển tiền cho bạn cùng phòng.
 
-**Mã người tham gia:** P1 · **Đúng tiêu chí tuyển:** Không. Trong 7 ngày qua người này không chuyển cho bạn bè hay người thân, chỉ chuyển khoản trả shipper (đơn Shopee). · **Đồng ý ghi âm:** Có
+**Mã người tham gia:** P1 · **Đúng tiêu chí tuyển:** Có — kể đã chuyển cho bạn cùng phòng hôm qua, sau khi bạn đặt cơm giúp (00:02–00:18). · **Đồng ý ghi âm:** Chưa xác minh — transcript không thể hiện lời xin phép hoặc xác nhận đồng ý ghi âm; không suy ra là đã đồng ý. Cần xác minh trước khi sử dụng bản ghi theo yêu cầu Chặng 3.
 
 | Điều cần giữ lại | Ghi chép |
 |---|---|
-| Câu chuyện gần nhất: user đang ở đâu và cố làm gì? | Mua hàng Shopee, cần chuyển khoản trả shipper. Shipper gửi sẵn số tiền và STK, có lúc gửi QR. Chưa xác định được ngày cụ thể hay user đang ở đâu. |
-| User đã thực sự làm gì? (các bước theo thứ tự) | Lưu QR hoặc copy STK shipper gửi → mở app VietinBank, đăng nhập → dán STK → điền số tiền → chuyển. Số tiền biết chính xác từ đầu. Rảnh thì chuyển luôn, bận thì để sau (nói chung chung). |
-| Khó khăn và workaround đã dùng | **Khó khăn:** ngại bước lưu QR/STK, dán sang app ngân hàng rồi điền số tiền, vì mỗi lần là một shipper khác (người nhận mới). **Workaround:** bạn bè, người thân thì lưu vào danh sách “Người nhận”, lần sau chỉ cần chọn. Với nhóm này user *chưa gặp vấn đề gì*. |
-| Hậu quả hoặc chi phí | **Đã chuyển nhầm một lần:** định chuyển tiền học (khá lớn) cho trung tâm, nhập STK trung tâm nhưng giao dịch lại đi sang STK một người bạn đã lưu. User không phát hiện, người bạn tự thấy và nhắn lại. User cho là do *quá vội*. Chưa hỏi được: thời điểm, cách lấy lại tiền, mất bao lâu. |
-| Điều bất ngờ, trái giả thuyết hoặc một exact quote | *“về người thân hay bạn bè thì mình cũng… hiện tại mình chưa thấy gặp vấn đề gì.”* · *“shipper mà, có thể là hôm nay anh này, có thể là hôm nay anh khác… mình hơi bị lười trong cái việc mà lưu số tài khoản và vào ngân hàng paste lại rồi mình dán rồi mình điền số tiền.”* · *“mình điền tài khoản của trung tâm vào nhưng mà khi mà chuyển khoản thì nó lại nhảy sang tài khoản của bạn mình và lúc đấy mình lại không biết.”* |
-| **Nghiêng về:** A / B / Không rõ / Khác. Căn cứ: | **A, nhưng chỉ khi người nhận là người mới**, và trong bối cảnh trả shipper chứ không phải P2P. Với người nhận quen thì **không có pain**. **Không thấy B**, vì số tiền luôn biết trước. Hai câu “đúng rồi” cuối buổi là trả lời cho câu hỏi dẫn dắt nên không tính. |
+| Câu chuyện gần nhất: user đang ở đâu và cố làm gì? | Hôm qua chuyển tiền cho bạn cùng phòng sau khi nhờ bạn đặt cơm/mua đồ ăn giúp (00:12–00:18, 00:50–00:58). **Địa điểm, số tiền và thời gian chuyển ngay hay để sau:** chưa được làm rõ. |
+| User đã thực sự làm gì? (các bước theo thứ tự) | P1 nói sau khi nhận mã hoặc thông tin chuyển tiền thì cần khoảng **30 giây–1 phút** để lưu mã hoặc nhập thông tin tài khoản, rồi nhập số tiền (00:58–01:21). P1 mô tả các cách thường dùng: gặp trực tiếp thì mở, đăng nhập app ngân hàng và quét mã; nhận mã qua tin nhắn thì tải ảnh, mở app và chọn ảnh để quét; không có mã thì nhập số tài khoản rồi số tiền (01:28–02:06). **Chưa rõ cách nào đã dùng trong lần trả tiền cơm hôm qua**; mốc 30 giây–1 phút là ước lượng P1 nêu, không phải đo thực tế. |
+| Khó khăn và workaround đã dùng | P1 nói việc nhập thông tin người nhận/quét mã mất thời gian hơn nhập số tiền (02:07–02:27; đoạn phiên âm có lỗi). Với người mới, P1 kể một lần đặt đồ ăn qua Zalo: người bán gửi ảnh mã, P1 tải ảnh rồi mở app ngân hàng để quét (03:38–04:01). Với người chuyển thường xuyên, P1 dùng chức năng lưu tài khoản đã chuyển, nhưng vẫn cần nhập số tiền và phải lưu thông tin trước (04:03–04:33). |
+| Hậu quả hoặc chi phí | Khoảng một tháng trước P1 kể đã chuyển nhầm số tiền cho bạn do **nhập dư một số 0**; P1 vào lịch sử giao dịch, chụp màn hình và gửi cho bạn để xử lý phần tiền đó; P1 nói việc này tốn thời gian và công sức (02:36–03:07). **Chưa rõ kết quả hoàn tiền hoặc thời gian xử lý.** P1 cũng nói đã có vài lần để quên và được bạn nhắc, gắn với app ngân hàng hoặc Wi-Fi không ổn định (03:08–03:26; phiên âm lỗi, cần xác minh). Không có chi tiết về một lần cụ thể hay bằng chứng rằng các lần này do thao tác nhập. |
+| Điều bất ngờ, trái giả thuyết hoặc một exact quote | Vấn đề P1 kể không chỉ liên quan tìm người nhận: có lần nhập sai số tiền và có lần trì hoãn gắn với app/kết nối. Trích **nguyên văn transcript tự động**, có thể khác lời nói thật: “mình nhập dư 1 số không” (02:45–02:48); “nó cũng hơi tốn thời gian bất tiện cho mình thật” (01:19–01:21). |
+| **Nghiêng về:** A / B / Không rõ / Khác. Căn cứ: | **A có tín hiệu, chưa đủ kết luận:** P1 tự mô tả việc nhập thông tin/quét mã tốn thời gian và nhập số tiền nhanh hơn. Trải nghiệm nhập dư số 0 cho thấy sai sót nhập liệu có hậu quả, nhưng không chứng minh đã chọn nhầm người hay trì hoãn vì thao tác. **Khác/B cần tìm hiểu thêm:** có đề cập quên sau khi gặp vấn đề app/Wi-Fi, song chưa có câu chuyện cụ thể; chưa có bằng chứng về khó chốt số tiền. Lần chuyển cho người mới là trả người bán đồ ăn, không phải trả bạn bè/người thân. |
+
+**Giới hạn của dữ liệu P1:**
+
+- Transcript không ghi rõ số lần chuyển trong tuần, số người nhận, số tiền của lần trả cơm, cách biết số tiền hay địa điểm; không tự điền các thông tin này.
+- Ví dụ người nhận mới là **người bán**, nên chỉ là bối cảnh bổ sung, không dùng để khẳng định hành vi chuyển P2P cho người quen.
+- Cuối buổi P1 tự nêu ý tưởng gom mã QR và nhập hoặc nói để tự tìm người/điền tiền (04:48–05:12). Đây là **ý tưởng**, không phải bằng chứng về hành vi hoặc mức độ sẵn sàng sử dụng tính năng.
+- Một số câu hỏi đặt lựa chọn sẵn, chẳng hạn hỏi bước tìm người nhận hay nhập tiền/nội dung (02:07–02:12). Cần cân nhắc nguy cơ dẫn dắt khi diễn giải câu trả lời.
+- Không có bằng chứng trong transcript về việc đổi vai hoặc hoàn thành đủ lượt phỏng vấn 15 phút; cần xác minh riêng với người thực hiện.
 
 ### Interview Record · P2 · Interviewer: ………
 
-**Mã người tham gia:** P2 · **Đúng tiêu chí tuyển:** Có / Không · **Đồng ý ghi âm:** Có / Không
+**Mã người tham gia:** P2 · **Đúng tiêu chí tuyển:** Không — trong 7 ngày qua không chuyển cho bạn bè/người thân, chỉ chuyển khoản cho shipper (đơn Shopee). Evidence dùng được nhưng **lệch tiêu chí**. · **Đồng ý ghi âm:** Có (file `VinUniversity.m4a`)
 
 | Điều cần giữ lại | Ghi chép |
 |---|---|
-| Câu chuyện gần nhất: user đang ở đâu và cố làm gì? | |
-| User đã thực sự làm gì? (các bước theo thứ tự) | |
-| Khó khăn và workaround đã dùng | |
-| Hậu quả hoặc chi phí | |
-| Điều bất ngờ, trái giả thuyết hoặc một exact quote | |
-| **Nghiêng về:** A / B / Không rõ / Khác. Căn cứ: | |
+| Câu chuyện gần nhất: user đang ở đâu và cố làm gì? | Mua hàng trên Shopee, cần chuyển khoản trả tiền cho shipper. Shipper gửi sẵn **số tiền** và **STK** (có lúc gửi mã QR). Chưa xác định được ngày cụ thể và user đang ở đâu. |
+| User đã thực sự làm gì? (các bước theo thứ tự) | Mở app **VietinBank** → đăng nhập → lưu QR hoặc copy STK shipper gửi → vào app ngân hàng **dán STK** → **điền số tiền** → chuyển. Số tiền biết chính xác từ đầu (shipper gửi). Lúc rảnh thì chuyển luôn, lúc bận thì để sau (nói chung chung, chưa neo vào một lần cụ thể). |
+| Khó khăn và workaround đã dùng | **Khó khăn:** ngại bước lưu QR/STK rồi dán sang app ngân hàng và điền số tiền, vì mỗi lần là một shipper khác (**người nhận mới**). **Workaround:** với bạn bè/người thân thì lưu vào danh sách “Người nhận”, lần sau chỉ chọn rồi chuyển — user nói với nhóm này *chưa gặp vấn đề gì*. |
+| Hậu quả hoặc chi phí | Đã **chuyển nhầm một lần**: định chuyển **tiền học** (số tiền khá lớn) cho trung tâm, nhập STK trung tâm nhưng giao dịch lại đi sang **STK của một người bạn đã lưu trong danh bạ**; user không phát hiện, người bạn tự thấy và nhắn lại. User cho là do *quá vội*. Chưa hỏi được: thời điểm, cách lấy lại tiền, mất bao lâu. |
+| Điều bất ngờ, trái giả thuyết hoặc một exact quote | **Trái giả thuyết với người nhận quen:** *“về người thân hay bạn bè thì mình cũng… hiện tại mình chưa thấy gặp vấn đề gì.”* · **Pain nằm ở người nhận mới:** *“shipper mà, có thể là hôm nay anh này, có thể là hôm nay anh khác… mình hơi bị lười trong cái việc mà lưu số tài khoản và vào ngân hàng paste lại rồi mình dán rồi mình điền số tiền.”* · **Rủi ro khi app tự lấy người nhận đã lưu:** *“mình điền tài khoản của trung tâm vào nhưng mà khi mà chuyển khoản thì nó lại nhảy sang tài khoản của bạn mình và lúc đấy mình lại không biết.”* |
+| **Nghiêng về:** A / B / Không rõ / Khác. Căn cứ: | **A, nhưng chỉ với người nhận mới** (shipper, không phải P2P) — directive dựa vào danh bạ/lịch sử nên không giúp được trường hợp này. Với **người nhận quen**, A **yếu** (đã có danh sách người nhận, “chưa thấy gặp vấn đề gì”). **B không thấy** (số tiền luôn biết trước). *Lưu ý:* hai câu “đúng rồi” cuối buổi trả lời cho câu hỏi dẫn dắt của interviewer nên **không tính là evidence**. |
 
 ### Interview Record · P3 · Interviewer: ………
 
@@ -165,19 +173,19 @@ Khi cả 3 người về, mỗi người đọc **câu chuyện của mình tron
 
 | | P1 | P2 | P3 |
 |---|---|---|---|
-| Đúng tiêu chí? | Không (trả shipper) | | Có, một phần (chưa có sự kiện cụ thể) |
-| Vướng ở đâu (A / B / khác) | A, khi người nhận mới | | A khi người nhận mới · B khi chia tiền nhóm |
-| Có hậu quả cụ thể? | Có: đã chuyển nhầm tiền học sang STK bạn | | Suýt nhầm người tên giống; quên trả bị bạn nhắc (chưa có chi tiết) |
-| Người nhận mới hay cố định? | Shipper luôn mới; bạn bè, người thân đã lưu | | Cả hai; người quen chọn từ danh sách gần đây |
-| Workaround | Lưu người nhận quen; lưu QR, copy STK shipper | | Danh sách gần đây, lịch sử giao dịch; copy STK từ Zalo/Messenger; kiểm tra kỹ tên |
-| Quote đáng nhớ nhất | *“về người thân hay bạn bè thì… hiện tại mình chưa thấy gặp vấn đề gì.”* | | *“mình định chuyển sau nhưng lại quên. Đến khi bạn nhắn tin nhắc thì mình mới nhớ ra.”* |
+| Đúng tiêu chí? | Có — bạn cùng phòng | Không — chỉ chuyển cho shipper | Có, một phần (chưa có sự kiện cụ thể) |
+| Vướng ở đâu (A / B / khác) | Tín hiệu A; cũng nhắc vấn đề app/kết nối, chưa đủ chi tiết | A — lưu/dán STK cho người nhận mới (shipper) | A khi người nhận mới · B khi chia tiền nhóm |
+| Có hậu quả cụ thể? | Nhập dư một số 0, phải gửi ảnh giao dịch cho bạn xử lý; kết quả chưa rõ | Có — từng chuyển nhầm tiền học sang STK bạn đã lưu | Suýt nhầm người tên giống; quên trả bị bạn nhắc (chưa có chi tiết) |
+| Người nhận mới hay cố định? | Bạn cùng phòng; ví dụ người mới là người bán đồ ăn | Shipper: mới mỗi lần · Người thân/bạn bè: đã lưu sẵn, không vướng | Cả hai; người quen chọn từ danh sách gần đây |
+| Workaround | Lưu tài khoản người thường chuyển; tải ảnh mã để quét | Lưu vào danh sách “Người nhận” | Danh sách gần đây, lịch sử giao dịch; copy STK từ Zalo/Messenger; kiểm tra kỹ tên |
+| Quote đáng nhớ nhất | “mình nhập dư 1 số không” — transcript tự động, 02:45–02:48 | *“về người thân hay bạn bè thì… hiện tại mình chưa thấy gặp vấn đề gì”* | *“mình định chuyển sau nhưng lại quên. Đến khi bạn nhắn tin nhắc thì mình mới nhớ ra.”* |
 
-**Pattern sơ bộ từ P1 và P3:**
+**Pattern sơ bộ từ P1, P2, P3:**
 
-- Với **người nhận quen**, cả hai người đều đã có danh sách lưu sẵn hoặc chuyển gần đây, và không thấy vấn đề gì. Như vậy **A yếu đi** ở nhóm người nhận quen, tức phần lớn các lần chuyển P2P.
-- Pain thao tác xuất hiện rõ ở **người nhận mới**: phải lấy STK từ tin nhắn rồi copy qua lại giữa hai app.
-- **Rủi ro chuyển nhầm** có thật ở cả hai người. Riêng P1 bị nhầm chính vì app tự lấy người nhận đã lưu, nên đây cũng là cảnh báo cho cách “AI tự chọn người nhận”.
-- **B xuất hiện ở P3**, khi chia tiền nhóm rồi quên trả. Cần P2 và các buổi sau để xem B có lặp lại không.
+- **Với người nhận quen, A yếu.** P2 và P3 đều đã có danh sách người nhận lưu sẵn hoặc chuyển gần đây; P2 nói thẳng là *“chưa thấy gặp vấn đề gì”*.
+- **Pain thao tác xuất hiện rõ ở người nhận mới** ở cả 3 người: lấy STK hoặc ảnh QR từ tin nhắn rồi chuyển sang app ngân hàng. Nhưng ví dụ của P1 và P2 là **người bán, shipper**, không phải bạn bè; directive dựa vào danh bạ và lịch sử nên không giúp được trường hợp này.
+- **Sai sót có hậu quả thật** ở cả 3: P1 nhập dư một số 0, P2 chuyển nhầm tiền học sang STK bạn đã lưu, P3 suýt nhầm người tên giống. Riêng P2 nhầm chính vì app tự lấy người nhận đã lưu, đây là cảnh báo cho cách “AI tự chọn người nhận”.
+- **B (quên, bị nhắc) có tín hiệu ở P1 và P3**, nhưng cả hai đều chưa kể được một lần cụ thể.
 
 Chỉ có 3 người nên **chưa kết luận gì**. Bảng này để nhóm thấy pattern sơ bộ và chuẩn bị cho chặng tiếp theo.
 
@@ -185,7 +193,7 @@ Chỉ có 3 người nên **chưa kết luận gì**. Bảng này để nhóm th
 
 > ### ✅ CHECKPOINT 3
 >
-> - [ ] Cả 3 thành viên đều đã làm interviewer một lượt *(đã có P1, P3; còn P2)*
-> - [ ] Có đủ 3 Interview Record (P1, P2, P3) *(còn P2)*
+> - [x] Cả 3 thành viên đều đã làm interviewer một lượt
+> - [x] Có đủ 3 Interview Record (P1, P2, P3)
 > - [ ] Có bản ghi âm đã được người tham gia đồng ý, hoặc ghi chú rõ là họ không đồng ý ghi âm
 > - [ ] Không có lời khen hay câu “mình sẽ dùng” nào được ghi vào cột bằng chứng
