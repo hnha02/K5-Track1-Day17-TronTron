@@ -21,7 +21,7 @@ Thứ tự hai lượt có thể đảo, miễn là mỗi người làm intervie
 | Thành viên | Mã người tham gia | Đạt tiêu chí? |
 |---|---|---|
 | Thành viên 1: Hoàng Minh Diệp | P1 | Có — chuyển cho bạn cùng phòng trong 7 ngày qua |
-| Thành viên 2: Nhài | P2 | Không (chỉ chuyển cho shipper) |
+| Thành viên 2: Phùng Thị Nhài | P2 | Không (chỉ chuyển cho shipper) |
 | Thành viên 3: Trần Thị Hà Anh | P3 | Có, một phần (chưa có sự kiện cụ thể) |
 
 > Không ghi tên thật của người được phỏng vấn vào file, chỉ dùng mã P1, P2, P3.
@@ -128,13 +128,9 @@ Sau đó tắt ghi âm.
 - Một số câu hỏi đặt lựa chọn sẵn, chẳng hạn hỏi bước tìm người nhận hay nhập tiền/nội dung (02:07–02:12). Cần cân nhắc nguy cơ dẫn dắt khi diễn giải câu trả lời.
 - Không có bằng chứng trong transcript về việc đổi vai hoặc hoàn thành đủ lượt phỏng vấn 15 phút; cần xác minh riêng với người thực hiện.
 
-### Interview Record · P2 · Interviewer: Nhài
+### Interview Record · P2 · Interviewer: Phùng Thị Nhài (2A202603725)
 
-<<<<<<< HEAD
-**Mã người tham gia:** P2 · **Đúng tiêu chí tuyển:** Không — trong 7 ngày qua không chuyển cho bạn bè/người thân, chỉ chuyển khoản cho shipper (đơn Shopee). Evidence dùng được nhưng **lệch tiêu chí**. · **Đồng ý ghi âm:** Có (file `interview/MaHV-Nhai-recording.m4a`)
-=======
-**Mã người tham gia:** P2 · **Đúng tiêu chí tuyển:** Không — trong 7 ngày qua không chuyển cho bạn bè/người thân, chỉ chuyển khoản cho shipper (đơn Shopee). Evidence dùng được nhưng **lệch tiêu chí**. · **Đồng ý ghi âm:** Có (file `evidence/P2_record.m4a`)
->>>>>>> 3fa8ce754a6dfe556868a1aa19b754c1fe496f28
+**Mã người tham gia:** P2 · **Đúng tiêu chí tuyển:** Không — trong 7 ngày qua không chuyển cho bạn bè/người thân, chỉ chuyển khoản cho shipper (đơn Shopee). Evidence dùng được nhưng **lệch tiêu chí**. · **Đồng ý ghi âm:** Có (file `interview/2A202603725-recording.m4a`)
 
 | Điều cần giữ lại | Ghi chép |
 |---|---|

@@ -1,6 +1,6 @@
-# Transcript · P2 · Interviewer: Nhài (mã HV: bổ sung)
+# Transcript · P2 · Interviewer: Phùng Thị Nhài (2A202603725)
 
-> Bản ghi: [MaHV-Nhai-recording.m4a](MaHV-Nhai-recording.m4a) (~05:52).
+> Bản ghi: [2A202603725-recording.m4a](2A202603725-recording.m4a) (~05:52).
 > Transcript tạo tự động bằng faster-whisper (model small, tiếng Việt), **giữ nguyên lời của cả hai bên, không tóm tắt hay sửa ý**. Có chỗ nhận dạng sai từ; khi trích dẫn nên nghe lại bản ghi.
 > Công cụ không tách người nói (interviewer và người tham gia nằm chung).
 
