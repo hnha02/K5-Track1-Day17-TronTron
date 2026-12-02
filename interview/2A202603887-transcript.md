@@ -1,6 +1,6 @@
-# Transcript · P3 · Interviewer: Trần Thị Hà Anh (mã HV: bổ sung)
+# Transcript · P3 · Interviewer: Trần Thị Hà Anh (2A202603887)
 
-> Bản ghi: [MaHV-HaAnh-recording.m4a](MaHV-HaAnh-recording.m4a) (~06:33).
+> Bản ghi: [2A202603887-recording.m4a](2A202603887-recording.m4a) (~06:33).
 > Transcript tạo tự động bằng faster-whisper (model small, tiếng Việt), **giữ nguyên lời của cả hai bên, không tóm tắt hay sửa ý**. Có chỗ nhận dạng sai từ; khi trích dẫn nên nghe lại bản ghi.
 > Công cụ không tách người nói (interviewer và người tham gia nằm chung).
 
