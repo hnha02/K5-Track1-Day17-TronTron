@@ -7,7 +7,7 @@ Danh sách thành viên: xem [TEAM.md](TEAM.md).
 | Interviewer | Người tham gia | Notes | Bản ghi | Transcript |
 |---|---|---|---|---|
 | Hoàng Minh Diệp | P1 | [notes](interview/2A202603764-notes.md) | [m4a](interview/2A202603764-recording.m4a) | [md](interview/2A202603764-transcript.md) |
-| Phùng Thị Nhài | P2 | [notes](interview/MaHV-Nhai-notes.md) | [m4a](interview/MaHV-Nhai-recording.m4a) | [md](interview/MaHV-Nhai-transcript.md) |
+| Phùng Thị Nhài | P2 | [notes](interview/2A202603725-notes.md) | [m4a](interview/2A202603725-recording.m4a) | [md](interview/2A202603725-transcript.md) |
 | Trần Thị Hà Anh | P3 | [notes](interview/2A202603887-notes.md) | [m4a](interview/2A202603887-recording.m4a) | [md](interview/2A202603887-transcript.md) |
 
 ---
@@ -460,7 +460,7 @@ Nếu phỏng vấn thêm, nên ưu tiên người **đúng tiêu chí** và h�
 2. **Điều gì làm tôi bất ngờ, và điều gì vẫn chưa biết?** Tôi bất ngờ khi P1 kể đã nhập dư một số 0 và phải gửi ảnh giao dịch cho bạn để xử lý; đây là hậu quả thực tế của sai sót nhập liệu, nhưng chưa cho biết đã lấy lại tiền hay mất bao lâu. P1 cũng nhắc việc quên chuyển sau khi app ngân hàng hoặc Wi-Fi gặp trục trặc, song chưa kể một sự kiện đủ cụ thể để kiểm chứng giả thuyết B. Ví dụ người nhận mới lại là người bán đồ ăn, không phải bạn bè/người thân. Vì vậy, cuộc phỏng vấn gợi ra hướng cần tìm hiểu tiếp chứ chưa đủ để kết luận về người nhận mới trong P2P.
 3. **Tôi sẽ làm gì khác lần sau?** Bản ghi chỉ khoảng 5 phút 16 giây, ngắn hơn lượt phỏng vấn 15 phút dự kiến; lần sau tôi sẽ dành thêm thời gian để đào sâu thay vì chuyển câu hỏi quá nhanh. Tôi cũng sẽ hỏi ít câu gợi ý lựa chọn hơn. Thay vì hỏi người tham gia mất thời gian ở bước tìm người nhận hay nhập tiền/nội dung, tôi sẽ để họ kể quy trình trước rồi hỏi lần lượt: “Sau đó bạn làm gì?”, “Bạn dùng cách nào trong lần hôm qua?” và “Chuyện gì xảy ra sau khi gửi ảnh giao dịch cho bạn?”. Tôi sẽ hỏi rõ thời điểm, cách biết số tiền, chuyển ngay hay để sau, kết quả xử lý giao dịch nhầm và mức độ lặp lại. Cuối cùng, tôi sẽ phân biệt rõ lời kể về một sự kiện cụ thể với thói quen nói chung, ghi riêng điều chưa biết, và kiểm tra transcript với bản ghi trước khi trích dẫn.
 
-### Phùng Thị Nhài · *(mã học viên)*
+### Phùng Thị Nhài · 2A202603725
 
 1. …
 2. …

@@ -4,4 +4,4 @@
 |---|---|
 | Trần Thị Hà Anh | 2A202603887 |
 | Hoàng Minh Diệp | 2A202603764 |
-| Phùng Thị Nhài | *(bổ sung)* |
+| Phùng Thị Nhài | 2A202603725 |
